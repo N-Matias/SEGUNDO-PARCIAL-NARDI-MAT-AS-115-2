@@ -1,0 +1,29 @@
+{
+    "partidas": [
+        {
+            "nombre": "Matias",
+            "puntaje": 725,
+            "fecha": "2025-12-03 06:26"
+        },
+        {
+            "nombre": "Matias",
+            "puntaje": 25,
+            "fecha": "2025-12-03 06:28"
+        },
+        {
+            "nombre": "Matias",
+            "puntaje": 825,
+            "fecha": "2025-12-03 06:29"
+        },
+        {
+            "nombre": "Matias",
+            "puntaje": 700,
+            "fecha": "2025-12-03 08:40"
+        },
+        {
+            "nombre": "Matias",
+            "puntaje": 825,
+            "fecha": "2025-12-03 08:49"
+        }
+    ]
+}
