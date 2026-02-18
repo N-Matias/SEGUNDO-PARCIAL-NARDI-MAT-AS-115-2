@@ -24,6 +24,546 @@
             "nombre": "Matias",
             "puntaje": 825,
             "fecha": "2025-12-03 08:49"
+        },
+        {
+            "nombre": "Matias",
+            "puntaje": -75,
+            "fecha": "2025-12-03 10:02"
+        },
+        {
+            "nombre": "Jose",
+            "puntaje": 0,
+            "fecha": "2025-12-03 10:06"
+        },
+        {
+            "nombre": "Jose2",
+            "puntaje": 105,
+            "fecha": "2025-12-03 10:06"
+        },
+        {
+            "nombre": "Jose3",
+            "puntaje": 105,
+            "fecha": "2025-12-03 10:07"
+        },
+        {
+            "nombre": "Matías",
+            "puntaje": 125,
+            "fecha": "2025-12-08 22:56"
+        },
+        {
+            "nombre": "Matias",
+            "puntaje": 1475,
+            "fecha": "2025-12-09 03:26"
+        },
+        {
+            "nombre": "asas",
+            "puntaje": 900,
+            "fecha": "2025-12-09 03:36"
+        },
+        {
+            "nombre": "Matías",
+            "puntaje": 1200,
+            "fecha": "2025-12-09 04:05"
+        },
+        {
+            "nombre": "Matías",
+            "puntaje": 800,
+            "fecha": "2025-12-09 04:07"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 0,
+            "fecha": "2025-12-09 06:09"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 0,
+            "fecha": "2025-12-09 06:10"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 0,
+            "fecha": "2025-12-09 06:10"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 0,
+            "fecha": "2025-12-09 06:10"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 0,
+            "fecha": "2025-12-09 06:10"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": -75,
+            "fecha": "2025-12-09 06:12"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 0,
+            "fecha": "2025-12-09 06:12"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": -50,
+            "fecha": "2025-12-09 06:16"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": -150,
+            "fecha": "2025-12-09 06:16"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 25,
+            "fecha": "2025-12-09 06:17"
+        },
+        {
+            "nombre": "Mati",
+            "puntaje": 3900,
+            "fecha": "2025-12-09 06:22"
+        },
+        {
+            "nombre": "Mattttttt",
+            "puntaje": 25,
+            "fecha": "2025-12-09 06:22"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 500,
+            "fecha": "2025-12-09 20:07"
+        },
+        {
+            "nombre": "12345",
+            "puntaje": 600,
+            "fecha": "2025-12-09 20:15"
+        },
+        {
+            "nombre": "12345",
+            "puntaje": 0,
+            "fecha": "2025-12-09 20:15"
+        },
+        {
+            "nombre": "12345",
+            "puntaje": 0,
+            "fecha": "2025-12-09 20:15"
+        },
+        {
+            "nombre": "asdasas",
+            "puntaje": 50,
+            "fecha": "2025-12-09 20:20"
+        },
+        {
+            "nombre": "ddd",
+            "puntaje": 0,
+            "fecha": "2025-12-09 20:27"
+        },
+        {
+            "nombre": "asasa",
+            "puntaje": 0,
+            "fecha": "2025-12-09 20:30"
+        },
+        {
+            "nombre": "sasdfa",
+            "puntaje": 0,
+            "fecha": "2025-12-09 20:33"
+        },
+        {
+            "nombre": "asasa",
+            "puntaje": -50,
+            "fecha": "2025-12-09 20:48"
+        },
+        {
+            "nombre": "dasdsad",
+            "puntaje": 275,
+            "fecha": "2025-12-09 20:49"
+        },
+        {
+            "nombre": "dasdad",
+            "puntaje": 25,
+            "fecha": "2025-12-09 20:49"
+        },
+        {
+            "nombre": "sasasa",
+            "puntaje": 0,
+            "fecha": "2025-12-09 20:57"
+        },
+        {
+            "nombre": "assdsads",
+            "puntaje": 125,
+            "fecha": "2025-12-09 20:57"
+        },
+        {
+            "nombre": "sasa",
+            "puntaje": 25,
+            "fecha": "2025-12-09 21:00"
+        },
+        {
+            "nombre": "sdasdsa",
+            "puntaje": 25,
+            "fecha": "2025-12-09 21:00"
+        },
+        {
+            "nombre": "sdadsad",
+            "puntaje": 500,
+            "fecha": "2025-12-09 21:00"
+        },
+        {
+            "nombre": "asdasdas",
+            "puntaje": 0,
+            "fecha": "2025-12-09 21:02"
+        },
+        {
+            "nombre": "sdadsa",
+            "puntaje": -50,
+            "fecha": "2025-12-09 21:07"
+        },
+        {
+            "nombre": "asdsdsad",
+            "puntaje": 25,
+            "fecha": "2025-12-09 21:07"
+        },
+        {
+            "nombre": "dsadssas",
+            "puntaje": 25,
+            "fecha": "2025-12-09 21:07"
+        },
+        {
+            "nombre": "sdadasd",
+            "puntaje": 25,
+            "fecha": "2025-12-09 21:12"
+        },
+        {
+            "nombre": "sadsads",
+            "puntaje": 25,
+            "fecha": "2025-12-09 21:14"
+        },
+        {
+            "nombre": "sadsads",
+            "puntaje": -25,
+            "fecha": "2025-12-09 21:14"
+        },
+        {
+            "nombre": "sadsads",
+            "puntaje": -25,
+            "fecha": "2025-12-09 21:14"
+        },
+        {
+            "nombre": "asdsad",
+            "puntaje": 25,
+            "fecha": "2025-12-09 21:14"
+        },
+        {
+            "nombre": "dasdasd",
+            "puntaje": 125,
+            "fecha": "2025-12-09 21:15"
+        },
+        {
+            "nombre": "sdadad",
+            "puntaje": 125,
+            "fecha": "2025-12-09 21:15"
+        },
+        {
+            "nombre": "sdadadas",
+            "puntaje": 225,
+            "fecha": "2025-12-09 21:16"
+        },
+        {
+            "nombre": "sdadsa",
+            "puntaje": 25,
+            "fecha": "2025-12-09 21:16"
+        },
+        {
+            "nombre": "sadsada",
+            "puntaje": 325,
+            "fecha": "2025-12-09 21:17"
+        },
+        {
+            "nombre": "sadsadasa",
+            "puntaje": 275,
+            "fecha": "2025-12-09 21:17"
+        },
+        {
+            "nombre": "dasdasd",
+            "puntaje": -75,
+            "fecha": "2025-12-09 21:17"
+        },
+        {
+            "nombre": "dasdasd",
+            "puntaje": 0,
+            "fecha": "2025-12-09 21:17"
+        },
+        {
+            "nombre": "sdasds",
+            "puntaje": -75,
+            "fecha": "2025-12-09 21:19"
+        },
+        {
+            "nombre": "saasdsda",
+            "puntaje": 225,
+            "fecha": "2025-12-09 21:19"
+        },
+        {
+            "nombre": "dassadaa",
+            "puntaje": 75,
+            "fecha": "2025-12-09 21:20"
+        },
+        {
+            "nombre": "dasdaas",
+            "puntaje": -75,
+            "fecha": "2025-12-09 21:21"
+        },
+        {
+            "nombre": "sdasdasddsa",
+            "puntaje": 325,
+            "fecha": "2025-12-09 21:22"
+        },
+        {
+            "nombre": "dsadsad",
+            "puntaje": 225,
+            "fecha": "2025-12-09 21:29"
+        },
+        {
+            "nombre": "Matías",
+            "puntaje": 25,
+            "fecha": "2025-12-09 21:31"
+        },
+        {
+            "nombre": "Pedro",
+            "puntaje": 100,
+            "fecha": "2025-12-10 01:20"
+        },
+        {
+            "nombre": "Mati",
+            "puntaje": 125,
+            "fecha": "2025-12-10 07:47"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 100,
+            "fecha": "2025-12-10 07:54"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 25,
+            "fecha": "2025-12-10 07:55"
+        },
+        {
+            "nombre": "qMatías",
+            "puntaje": 600,
+            "fecha": "2025-12-10 08:33"
+        },
+        {
+            "nombre": "Matias",
+            "puntaje": 0,
+            "fecha": "2025-12-10 09:03"
+        },
+        {
+            "nombre": "Matias",
+            "puntaje": 100,
+            "fecha": "2025-12-10 09:05"
+        },
+        {
+            "nombre": "Matias",
+            "puntaje": 0,
+            "fecha": "2025-12-10 09:05"
+        },
+        {
+            "nombre": "Matias",
+            "puntaje": 225,
+            "fecha": "2025-12-10 09:06"
+        },
+        {
+            "nombre": "Matias",
+            "puntaje": 0,
+            "fecha": "2025-12-10 09:07"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 25,
+            "fecha": "2026-02-16 15:40"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 700,
+            "fecha": "2026-02-16 16:45"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 0,
+            "fecha": "2026-02-16 21:36"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 0,
+            "fecha": "2026-02-16 21:37"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 0,
+            "fecha": "2026-02-16 22:27"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 425,
+            "fecha": "2026-02-17 05:11"
+        },
+        {
+            "nombre": "mATT",
+            "puntaje": 275,
+            "fecha": "2026-02-17 05:13"
+        },
+        {
+            "nombre": "mATT",
+            "puntaje": 125,
+            "fecha": "2026-02-17 05:16"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 425,
+            "fecha": "2026-02-17 05:16"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 800,
+            "fecha": "2026-02-17 05:20"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 0,
+            "fecha": "2026-02-17 05:36"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 0,
+            "fecha": "2026-02-17 05:46"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 825,
+            "fecha": "2026-02-17 05:46"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 125,
+            "fecha": "2026-02-17 05:46"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 625,
+            "fecha": "2026-02-17 05:46"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 1175,
+            "fecha": "2026-02-17 05:46"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 0,
+            "fecha": "2026-02-17 05:53"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 125,
+            "fecha": "2026-02-17 05:56"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 125,
+            "fecha": "2026-02-17 05:56"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 2150,
+            "fecha": "2026-02-17 05:57"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 900,
+            "fecha": "2026-02-17 05:57"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 2050,
+            "fecha": "2026-02-17 05:57"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 1575,
+            "fecha": "2026-02-17 05:57"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 1200,
+            "fecha": "2026-02-17 05:57"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 1900,
+            "fecha": "2026-02-17 05:59"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 425,
+            "fecha": "2026-02-17 06:00"
+        },
+        {
+            "nombre": "Matias",
+            "puntaje": 225,
+            "fecha": "2026-02-17 06:00"
+        },
+        {
+            "nombre": "Matías",
+            "puntaje": 425,
+            "fecha": "2026-02-17 06:06"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 25,
+            "fecha": "2026-02-17 15:14"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 200,
+            "fecha": "2026-02-17 15:15"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 325,
+            "fecha": "2026-02-17 15:16"
+        },
+        {
+            "nombre": "Mati",
+            "puntaje": 780,
+            "fecha": "2026-02-17 23:16"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 650,
+            "fecha": "2026-02-18 14:15"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 1400,
+            "fecha": "2026-02-18 14:16"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 25,
+            "fecha": "2026-02-18 15:18"
+        },
+        {
+            "nombre": "Matt",
+            "puntaje": 400,
+            "fecha": "2026-02-18 15:21"
+        },
+        {
+            "nombre": "Matías",
+            "puntaje": 700,
+            "fecha": "2026-02-18 17:31"
         }
     ]
 }

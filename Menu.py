@@ -9,6 +9,15 @@ lista_botones = crear_lista_botones("texturas/textura_respuesta.png",CENTRO_X,CE
 titulo = pygame.image.load("texturas/icono.png")
 
 def mostrar_menu(pantalla: pygame.Surface, cola_eventos: list[pygame.event.Event]) -> str:
+    """Funcion encargada de mostrar el menu de la partida.
+
+    Args:
+        pantalla (pygame.Surface): Superficie donde suceden los eventos del Menu.
+        cola_eventos (list[pygame.event.Event]): Lista de eventos en el bucle de la partida.
+
+    Returns:
+        str: Devuelve la ventana menu o la ventana en la que se haya entrado al interactuar con el mismo.
+    """    
     ventana = "menu"
 
     for evento in cola_eventos:

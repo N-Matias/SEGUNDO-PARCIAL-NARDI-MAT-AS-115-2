@@ -1,4 +1,12 @@
 def cargar_preguntas(archivo="preguntas.csv"):
+    """Funcion que recibe un archivo csv y lo carga en un diccionario
+
+    Args:
+        archivo (str, optional): Recibe un archivo csv.
+
+    Returns:
+        _type_: Retorna una lista de diccionarios con el contenido del archivo.
+    """    
     lista_preguntas = []
 
     with open(archivo, "r", encoding="utf-8") as f:
